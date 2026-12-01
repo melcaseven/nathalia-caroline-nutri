@@ -65,8 +65,8 @@ if (yearEl) yearEl.textContent = new Date().getFullYear();
 // ==========================================
 // Testimonials carousel
 // ==========================================
-(function initCarousel() {
-  const root = document.getElementById('testimonialsCarousel');
+function initCarousel(rootId) {
+  const root = document.getElementById(rootId);
   if (!root) return;
   const track = root.querySelector('.carousel-track');
   const slides = Array.from(track.querySelectorAll('.carousel-slide'));
@@ -142,7 +142,9 @@ if (yearEl) yearEl.textContent = new Date().getFullYear();
   });
 
   buildDots();
-})();
+}
+initCarousel('testimonialsCarousel');
+initCarousel('galleryCarousel');
 
 // Ativa os pontinhos do carrossel no celular
 (function initPlansCarousel() {

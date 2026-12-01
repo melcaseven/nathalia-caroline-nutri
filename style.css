@@ -594,6 +594,28 @@ p  { margin: 0; }
   margin-top: 1rem;
 }
 
+/* Galeria de fotos (Sobre mim) — reaproveita o componente .carousel */
+.gallery-slide { flex-direction: column; }
+.gallery-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius-md);
+  background: var(--color-primary-soft);
+  border: 2px dashed var(--color-border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-align: center;
+  padding: var(--space-md);
+}
+.gallery-photo .icon { font-size: 1.8rem; opacity: 0.6; }
+.gallery-photo img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-md); }
+
 /* =========================================
    LOCAL DE ATENDIMENTO
    ========================================= */
